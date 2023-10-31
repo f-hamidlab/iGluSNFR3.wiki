@@ -66,6 +66,8 @@ The following figure shows the clustering of the above event locations into two 
 
 ## Calculating Event Statistics
 
+Before calculating event statistics, It is recommended to check that event clusters are segmented correctly and there are no spike trains in your dataset. This can be done by going through the .png in the folder `ROI_signal`. Make necessary editing with the functions provided according to [04 Post‐Processing](https://github.com/f-hamidlab/iGluSNFR3/wiki/04-Post%E2%80%90Processing).
+
 After checking the events and ROIs, running the part `event statistics` would give the following fields in the structure `stats`:
 
 -   `N_syn` : (int) number of synapses (event clusters)
