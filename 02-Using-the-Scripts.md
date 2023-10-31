@@ -26,7 +26,9 @@
 
 2.  Change the file path in the session "Defining parameters".
 
-3.  Use `Run and Advance` to run the sections one by one. You may use the `Run` button if you are satisfied with the parameters.
+3.  Use `Run and Advance` to run the sections one by one. It is recommended to check if the default parameters apply to your data. For details of parameters used in each section, refer to [03 Data Processing](https://github.com/f-hamidlab/iGluSNFR3/wiki/03-Data-Processing).
+
+4.  You may use the `Run` button if you are satisfied with the parameters.
 
 # Citations
 
