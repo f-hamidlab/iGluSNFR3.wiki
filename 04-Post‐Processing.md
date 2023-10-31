@@ -26,4 +26,4 @@ The following figure is an example of the label mask after processing.
 
 ![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Fig_LabelMask.png)
 
-For record-keeping purposes, it is recommended to save a script for the post-processing of each trial.
+For record-keeping purposes, it is recommended to save a script for the post-processing of each trial. An example script can be found [here](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Scripts/Area3_1.m).
