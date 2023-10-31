@@ -39,7 +39,7 @@ Pixels with no event detected were removed. The following figure shows the mask 
 
 ![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Fig6_PxMask.png)
 
-## 2.2.4 Defining Regions of Interest
+## Defining Regions of Interest (ROI)
 
 ROIs were defined using the built-in MATLAB function `regionprops`. The first figure below shows the label mask after defining ROI. The second figure below shows the DFoF for each pixel in an ROI. The third figure below shows the average delta F for the ROI. Any event that only occurs in 1 pixel, within an ROI of more than 1 pixel, will be excluded from the analysis.
 
@@ -49,4 +49,36 @@ ROIs were defined using the built-in MATLAB function `regionprops`. The first fi
 
 ## Clustering Events
 
-For any ROI of area more than 1 pixel, location of each event was determined on the map of delta F. 2D Median filter was used to smooth out noise in the spatial domain before applying the `findpeaks_2d` function. If only one or no spatial peak was detected (due to a small area), a weighted average approach would be used to determine the location of event. @fig-findpeaks2d shows examples of an ROI with two synapses firing individually/ at the same time.
+For any ROI of an area of more than 1 pixel, the location of each event was determined on the map of delta F. A 2D Median filter was used to smooth out noise in the spatial domain before applying the `findpeaks_2d` function. If only one or no spatial peak was detected (due to a small area), a weighted average approach would be used to determine the location of the event. The following figures show examples of an ROI with two synapses firing individually/ at the same time.
+
+![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Area3_1_ROI030_t1.png)
+![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Area3_1_ROI030_t2.png)
+![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Area3_1_ROI030_t3.png)
+![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Area3_1_ROI030_t4.png)
+![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Area3_1_ROI030_t5.png)
+![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Area3_1_ROI030_t6.png)
+![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Area3_1_ROI030_t7.png)
+![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Area3_1_ROI030_t8.png)
+
+The following figure shows the clustering of the above event locations into two synapses. Clustering was based on the distance between centroids of two clusters, with a cutoff value set by `ops.cutoff`.
+
+![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/pxMap_ROI030.png)
+
+## Calculating Event Statistics
+
+After checking the events and ROIs, running the part `event statistics` would give the following fields in the structure `stats`:
+
+-   `N_syn` : (int) number of synapses (event clusters)
+
+-   `n_spikes_total` : (int) the total number of events
+
+-   `dff_all` : (1, n_spikes_total) array containing delta F over F of each event for all the synapses
+
+-   `dfft_all` : (1, n_spikes_total) array containing the timing of each event for all the synapses
+
+Synchronous firing can be checked from the following graphs.
+
+![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Fig8_SynchroniousSynapses.png)
+![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/Fig8_SynchroniousSynapses_sum.png)
+
+
