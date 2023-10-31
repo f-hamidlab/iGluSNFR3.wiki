@@ -7,5 +7,5 @@ With the assumption that the synaptic events would result in a faster increase i
 1.  Effectively picking up synaptic events from noise
 ![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/signal_ROI012.png)
 
-2.  Separates synapses close to each other
+2.  Effectively identifying the spatial-peak temporal-peak of each event, hence separating synapses close to each other
 ![image](https://github.com/f-hamidlab/iGluSNFR3/blob/main/Figures/pxMap_ROI030.png)
