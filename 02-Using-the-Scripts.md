@@ -22,7 +22,7 @@
 
 ## Running the Script
 
-1.  Open the script `multi_cell_activity_detection_v5.m`.
+1.  Open the script `multi_cell_activity_detection_pipeline.m`.
 
 2.  Change the file path in the session "Defining parameters".
 
